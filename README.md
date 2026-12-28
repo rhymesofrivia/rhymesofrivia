@@ -1,6 +1,6 @@
 # Furkan Can Türten
 
-Based in Turkey. I run [Syndice](https://syndice.co) (handmade resin dice & tabletop accessories), tinker with local LLMs, and build native Linux & CLI tools. Studying Korean Language & Literature at Ankara University and Computer Programming at Anadolu University.
+Based in Turkiye. I run [Syndice](https://syndice.co) (handmade resin dice & tabletop accessories), tinker with local LLMs, and build native Linux & CLI tools. Studying Korean Language & Literature at Ankara University and Computer Programming at Anadolu University.
 
 ### Projects
 
